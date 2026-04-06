@@ -1,8 +1,8 @@
-# FlowDesk - General Request System (GRS)
+# FlowDesk - General Request System
 
 ## Overview
 
-FlowDesk is a flexible, modular General Request System (GRS) designed to handle requests, approvals, and workflows across multiple departments such as HR, Engineering, and IT. It is built on PHP and PostgreSQL, and supports LDAP authentication, configurable forms, multi-step workflows, file attachments, and a role-based access control (RBAC) system.
+FlowDesk is a flexible, modular General Request System designed to handle requests, approvals, and workflows across multiple departments such as HR, Engineering, and IT. It is built on PHP and PostgreSQL, and supports LDAP authentication, configurable forms, multi-step workflows, file attachments, and a role-based access control (RBAC) system.
 
 ---
 
