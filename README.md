@@ -83,7 +83,7 @@ FlowDesk is a flexible, modular General Request System (GRS) designed to handle 
 
 3. **Set up the database:**
    ```bash
-   psql -U postgres -f database/schema.sql
+   psql -U postgres -f docs/database/schema.sql
    ```
 
 4. **Configure LDAP:** Update `config/ldap.php` with your domain credentials.
